@@ -1,11 +1,12 @@
 #### Fonction secondaire
 
-
-def ispalindrome(p):
-
-    # votre code ici
-    
+def ispalindrome(s):
+    s = s.replace(" ", "").lower()
+    if s == s[::-1]:
+        return True
     return False
+
+
 
 #### Fonction principale
 
